@@ -33,7 +33,7 @@ The administrator password is generated on first start and written to
 ```yaml
 services:
   appglance:
-    image: {{IMAGE}}:1.0.0
+    image: plainkit/appglance:1.0.0
     container_name: appglance
     restart: unless-stopped
     user: "1000:1000"
@@ -76,7 +76,7 @@ tests/            unit and API tests:  python tests/test_appglance.py
 Build a multi-architecture image:
 
 ```
-docker buildx build --platform linux/amd64,linux/arm64 -t {{IMAGE}}:1.0.0 --push .
+docker buildx build --platform linux/amd64,linux/arm64 -t plainkit/appglance:1.0.0 --push .
 ```
 
 Bug reports and ideas: [GitHub Issues](https://github.com/xietoutou/appglance/issues).
