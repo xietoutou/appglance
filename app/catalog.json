@@ -1,0 +1,1785 @@
+{
+ "publisher": "PlainKit",
+ "apps": [
+  {
+   "id": "plainkit-24seven",
+   "name": "24seven",
+   "ports": [
+    18247
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Richy1989/24seven/blob/main/README.md",
+   "project": "https://github.com/Richy1989/24seven"
+  },
+  {
+   "id": "plainkit-airstation",
+   "name": "Airstation",
+   "ports": [
+    18232
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/cheatsnake/airstation/blob/master/docs/overview.md",
+   "project": "https://github.com/cheatsnake/airstation"
+  },
+  {
+   "id": "plainkit-alerta",
+   "name": "Alerta",
+   "ports": [
+    18212
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.alerta.io/",
+   "project": "https://github.com/alerta/alerta"
+  },
+  {
+   "id": "plainkit-ampache",
+   "name": "Ampache",
+   "ports": [
+    18146
+   ],
+   "category": "Audio_Video_Entertainment",
+   "docs": "https://github.com/ampache/ampache/wiki",
+   "project": "https://github.com/ampache/ampache"
+  },
+  {
+   "id": "plainkit-attic",
+   "name": "Attic",
+   "ports": [
+    18173
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/lmmendes/attic/blob/main/README.md",
+   "project": "https://github.com/lmmendes/attic"
+  },
+  {
+   "id": "plainkit-backdrop",
+   "name": "Backdrop CMS",
+   "ports": [
+    18142
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.backdropcms.org/",
+   "project": "https://github.com/backdrop/backdrop"
+  },
+  {
+   "id": "plainkit-barassistant",
+   "name": "Bar Assistant",
+   "ports": [
+    18130
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.barassistant.app/",
+   "project": "https://github.com/karlomikus/bar-assistant"
+  },
+  {
+   "id": "plainkit-bbs-go",
+   "name": "BBS-GO",
+   "ports": [
+    18211
+   ],
+   "category": "Utilities",
+   "docs": "https://bbs-go.com/",
+   "project": "https://github.com/mlogclub/bbs-go"
+  },
+  {
+   "id": "plainkit-beancount-gs",
+   "name": "beancount-gs",
+   "ports": [
+    18196
+   ],
+   "category": "Utilities",
+   "docs": "https://www.yuque.com/chuyi-ble7p/beancount-gs",
+   "project": "https://github.com/BaoXuebin/beancount-gs"
+  },
+  {
+   "id": "plainkit-blackcandy",
+   "name": "Black Candy",
+   "ports": [
+    18153
+   ],
+   "category": "Audio_Video_Entertainment",
+   "docs": "https://github.com/blackcandy-org/blackcandy/blob/master/README.md",
+   "project": "https://github.com/blackcandy-org/blackcandy"
+  },
+  {
+   "id": "plainkit-card-hub",
+   "name": "Card-Hub",
+   "ports": [
+    18248
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/aon082910/card-hub/blob/master/README.md",
+   "project": "https://github.com/aon082910/card-hub"
+  },
+  {
+   "id": "plainkit-casdoor",
+   "name": "Casdoor",
+   "ports": [
+    18155
+   ],
+   "category": "Security",
+   "docs": "https://casdoor.ai/docs/overview",
+   "project": "https://github.com/casdoor/casdoor"
+  },
+  {
+   "id": "plainkit-cashbook",
+   "name": "Cashbook",
+   "ports": [
+    18230
+   ],
+   "category": "Utilities",
+   "docs": "https://doc.cashbook.oldmoon.top/guide/",
+   "project": "https://github.com/dingdangdog/cashbook"
+  },
+  {
+   "id": "plainkit-cells",
+   "name": "Pydio Cells",
+   "ports": [
+    18145
+   ],
+   "category": "Backup_Sync",
+   "docs": "https://pydio.com/en/docs/cells/v4",
+   "project": "https://github.com/pydio/cells"
+  },
+  {
+   "id": "plainkit-certd",
+   "name": "Certd",
+   "ports": [
+    18189
+   ],
+   "category": "Utilities",
+   "docs": "https://certd.docmirror.cn/guide/",
+   "project": "https://github.com/certd/certd"
+  },
+  {
+   "id": "plainkit-chaptarr",
+   "name": "Chaptarr",
+   "ports": [
+    18243
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Chaptarr/chaptarr/blob/main/README.md",
+   "project": "https://github.com/Chaptarr/chaptarr"
+  },
+  {
+   "id": "plainkit-chevereto",
+   "name": "Chevereto",
+   "ports": [
+    18131
+   ],
+   "category": "Photography_Video",
+   "docs": "https://v4-docs.chevereto.com/",
+   "project": "https://github.com/chevereto/chevereto"
+  },
+  {
+   "id": "plainkit-christmas-community",
+   "name": "Christmas Community",
+   "ports": [
+    18112
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Wingysam/Christmas-Community#readme",
+   "project": "https://github.com/Wingysam/Christmas-Community"
+  },
+  {
+   "id": "plainkit-churchcrm",
+   "name": "ChurchCRM",
+   "ports": [
+    18201
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.churchcrm.io",
+   "project": "https://github.com/ChurchCRM/CRM"
+  },
+  {
+   "id": "plainkit-comigo",
+   "name": "Comigo",
+   "ports": [
+    18183
+   ],
+   "category": "Utilities",
+   "docs": "https://comigo.xyz",
+   "project": "https://github.com/yumenaka/comigo"
+  },
+  {
+   "id": "plainkit-ctfd",
+   "name": "CTFd",
+   "ports": [
+    18000
+   ],
+   "category": "Security",
+   "docs": "https://docs.ctfd.io",
+   "project": "https://github.com/CTFd/CTFd"
+  },
+  {
+   "id": "plainkit-defectdojo",
+   "name": "DefectDojo",
+   "ports": [
+    18177
+   ],
+   "category": "Utilities",
+   "docs": "https://documentation.defectdojo.com",
+   "project": "https://github.com/DefectDojo/django-DefectDojo"
+  },
+  {
+   "id": "plainkit-dependencytrack",
+   "name": "Dependency-Track",
+   "ports": [
+    18167
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.dependencytrack.org/",
+   "project": "https://github.com/DependencyTrack/dependency-track"
+  },
+  {
+   "id": "plainkit-diarum",
+   "name": "Diarum",
+   "ports": [
+    18172
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.diarum.app/en/",
+   "project": "https://github.com/songtianlun/diarum"
+  },
+  {
+   "id": "plainkit-django-ca",
+   "name": "django-ca",
+   "ports": [
+    18220
+   ],
+   "category": "Utilities",
+   "docs": "https://django-ca.readthedocs.io/en/latest/",
+   "project": "https://github.com/mathiasertl/django-ca"
+  },
+  {
+   "id": "plainkit-dmoffice",
+   "name": "dmOffice",
+   "ports": [
+    18250
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Taloan/dmOffice/blob/master/docs/manual.md",
+   "project": "https://github.com/Taloan/dmOffice"
+  },
+  {
+   "id": "plainkit-dolibarr",
+   "name": "Dolibarr",
+   "ports": [
+    18122
+   ],
+   "category": "Web_Services",
+   "docs": "https://wiki.dolibarr.org/",
+   "project": "https://github.com/Dolibarr/dolibarr"
+  },
+  {
+   "id": "plainkit-domain-monitor",
+   "name": "Domain Admin",
+   "ports": [
+    18192
+   ],
+   "category": "Utilities",
+   "docs": "https://domain-admin.readthedocs.io/zh-cn/latest/index.html",
+   "project": "https://github.com/dromara/domain-admin"
+  },
+  {
+   "id": "plainkit-domainmod",
+   "name": "DomainMOD",
+   "ports": [
+    18181
+   ],
+   "category": "Utilities",
+   "docs": "https://domainmod.org/docs/userguide/",
+   "project": "https://github.com/domainmod/domainmod"
+  },
+  {
+   "id": "plainkit-domainwatchdog",
+   "name": "Domain Watchdog",
+   "ports": [
+    18162
+   ],
+   "category": "Utilities",
+   "docs": "https://domainwatchdog.eu/",
+   "project": "https://github.com/maelgangloff/domain-watchdog"
+  },
+  {
+   "id": "plainkit-dostalgia",
+   "name": "DOStalgia",
+   "ports": [
+    18245
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/droideparanoico/dostalgia/blob/main/README.md",
+   "project": "https://github.com/droideparanoico/dostalgia"
+  },
+  {
+   "id": "plainkit-droppedneedle",
+   "name": "DroppedNeedle",
+   "ports": [
+    18165
+   ],
+   "category": "Audio_Video_Entertainment",
+   "docs": "https://droppedneedle.com/docs",
+   "project": "https://github.com/DroppedNeedle/DroppedNeedle"
+  },
+  {
+   "id": "plainkit-duplistatus",
+   "name": "duplistatus",
+   "ports": [
+    18254
+   ],
+   "category": "Utilities",
+   "docs": "https://wsj-br.github.io/duplistatus/",
+   "project": "https://github.com/wsj-br/duplistatus"
+  },
+  {
+   "id": "plainkit-dvinyl",
+   "name": "DVinyl",
+   "ports": [
+    18110
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Kyonew/DVinyl/blob/main/docs/getting-started.md",
+   "project": "https://github.com/Kyonew/DVinyl"
+  },
+  {
+   "id": "plainkit-easyappointments",
+   "name": "Easy!Appointments",
+   "ports": [
+    18139
+   ],
+   "category": "Web_Services",
+   "docs": "https://easyappointments.org/docs.html",
+   "project": "https://github.com/alextselegidis/easyappointments"
+  },
+  {
+   "id": "plainkit-easyreader",
+   "name": "easyReader",
+   "ports": [
+    18237
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/zmfy/easy-Reader#readme",
+   "project": "https://github.com/zmfy/easy-Reader"
+  },
+  {
+   "id": "plainkit-ejabberd",
+   "name": "ejabberd",
+   "ports": [
+    18148,
+    18149
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.ejabberd.im/",
+   "project": "https://github.com/processone/ejabberd"
+  },
+  {
+   "id": "plainkit-elsa",
+   "name": "Elsa Workflows",
+   "ports": [
+    18186
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.elsaworkflows.io",
+   "project": "https://github.com/elsa-workflows/elsa-core"
+  },
+  {
+   "id": "plainkit-espial",
+   "name": "Espial",
+   "ports": [
+    18215
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/jonschoning/espial",
+   "project": "https://github.com/jonschoning/espial"
+  },
+  {
+   "id": "plainkit-espocrm",
+   "name": "EspoCRM",
+   "ports": [
+    18123
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.espocrm.com/",
+   "project": "https://github.com/espocrm/espocrm"
+  },
+  {
+   "id": "plainkit-euterpe",
+   "name": "Euterpe",
+   "ports": [
+    18216
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/ironsmile/euterpe",
+   "project": "https://github.com/ironsmile/euterpe"
+  },
+  {
+   "id": "plainkit-excaliself",
+   "name": "Excaliself",
+   "ports": [
+    18171
+   ],
+   "category": "Utilities",
+   "docs": "https://excaliself.com/docs/",
+   "project": "https://github.com/maciekzygmunt/excaliself"
+  },
+  {
+   "id": "plainkit-farmos",
+   "name": "farmOS",
+   "ports": [
+    18115
+   ],
+   "category": "Utilities",
+   "docs": "https://farmos.org/guide/",
+   "project": "https://github.com/farmOS/farmOS"
+  },
+  {
+   "id": "plainkit-fast-note-sync",
+   "name": "Fast Note Sync",
+   "ports": [
+    18187
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/haierkeys/fast-note-sync-service/tree/master/docs",
+   "project": "https://github.com/haierkeys/fast-note-sync-service"
+  },
+  {
+   "id": "plainkit-fidus-writer",
+   "name": "Fidus Writer",
+   "ports": [
+    18176
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/fiduswriter/fiduswriter/blob/main/README.md",
+   "project": "https://github.com/fiduswriter/fiduswriter"
+  },
+  {
+   "id": "plainkit-flagsmith",
+   "name": "Flagsmith",
+   "ports": [
+    18105
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.flagsmith.com/",
+   "project": "https://github.com/Flagsmith/flagsmith"
+  },
+  {
+   "id": "plainkit-flarum",
+   "name": "Flarum",
+   "ports": [
+    18154
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.flarum.org/",
+   "project": "https://github.com/flarum/flarum"
+  },
+  {
+   "id": "plainkit-flexget",
+   "name": "FlexGet",
+   "ports": [
+    18164
+   ],
+   "category": "Download",
+   "docs": "https://flexget.com/Configuration",
+   "project": "https://github.com/Flexget/Flexget"
+  },
+  {
+   "id": "plainkit-folderhost",
+   "name": "FolderHost",
+   "ports": [
+    18217
+   ],
+   "category": "Utilities",
+   "docs": "https://folderhost.org",
+   "project": "https://github.com/MertJSX/folderhost"
+  },
+  {
+   "id": "plainkit-galette",
+   "name": "Galette",
+   "ports": [
+    18193
+   ],
+   "category": "Web_Services",
+   "docs": "https://doc.galette.eu/en/master/",
+   "project": "https://github.com/galette/galette"
+  },
+  {
+   "id": "plainkit-galleria",
+   "name": "Galleria",
+   "ports": [
+    18246
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/BuiltByTed/Galleria/blob/master/README.md",
+   "project": "https://github.com/BuiltByTed/Galleria"
+  },
+  {
+   "id": "plainkit-gitsave",
+   "name": "GitSave",
+   "ports": [
+    18218
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/TimWitzdam/GitSave",
+   "project": "https://github.com/TimWitzdam/GitSave"
+  },
+  {
+   "id": "plainkit-glass-keep",
+   "name": "Glass Keep",
+   "ports": [
+    18178
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/nikunjsingh93/react-glass-keep/blob/main/README.md",
+   "project": "https://github.com/nikunjsingh93/react-glass-keep"
+  },
+  {
+   "id": "plainkit-glitchtip",
+   "name": "GlitchTip",
+   "ports": [
+    18132
+   ],
+   "category": "Development_Tools",
+   "docs": "https://glitchtip.com/documentation",
+   "project": "https://gitlab.com/glitchtip/glitchtip-backend"
+  },
+  {
+   "id": "plainkit-globaleaks",
+   "name": "GlobaLeaks",
+   "ports": [
+    18227
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.globaleaks.org/",
+   "project": "https://github.com/globaleaks/globaleaks-whistleblowing-software"
+  },
+  {
+   "id": "plainkit-glpi",
+   "name": "GLPI",
+   "ports": [
+    18152
+   ],
+   "category": "Utilities",
+   "docs": "https://help.glpi-project.org/",
+   "project": "https://github.com/glpi-project/glpi"
+  },
+  {
+   "id": "plainkit-goploy",
+   "name": "Goploy",
+   "ports": [
+    18214
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.goploy.cn/",
+   "project": "https://github.com/zhenorzz/goploy"
+  },
+  {
+   "id": "plainkit-groupoffice",
+   "name": "Group-Office",
+   "ports": [
+    18150
+   ],
+   "category": "Utilities",
+   "docs": "https://groupoffice.readthedocs.io/en/latest/",
+   "project": "https://github.com/Intermesh/groupoffice"
+  },
+  {
+   "id": "plainkit-growi",
+   "name": "GROWI",
+   "ports": [
+    18200
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.growi.org/en/guide/",
+   "project": "https://github.com/growilabs/growi"
+  },
+  {
+   "id": "plainkit-guacamole",
+   "name": "Guacamole",
+   "ports": [
+    18093
+   ],
+   "category": "Utilities",
+   "docs": "https://guacamole.apache.org/doc/gug/",
+   "project": "https://github.com/apache/guacamole-client"
+  },
+  {
+   "id": "plainkit-habitat",
+   "name": "Habitat",
+   "ports": [
+    18226
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/carlnewton/habitat",
+   "project": "https://github.com/carlnewton/habitat"
+  },
+  {
+   "id": "plainkit-halo",
+   "name": "Halo",
+   "ports": [
+    18090
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.halo.run",
+   "project": "https://github.com/halo-dev/halo"
+  },
+  {
+   "id": "plainkit-hasura",
+   "name": "Hasura GraphQL Engine",
+   "ports": [
+    18107
+   ],
+   "category": "Development_Tools",
+   "docs": "https://hasura.io/docs/2.0/index/",
+   "project": "https://github.com/hasura/graphql-engine"
+  },
+  {
+   "id": "plainkit-hertzbeat",
+   "name": "Apache HertzBeat",
+   "ports": [
+    18185
+   ],
+   "category": "Utilities",
+   "docs": "https://hertzbeat.apache.org/docs/",
+   "project": "https://github.com/apache/hertzbeat"
+  },
+  {
+   "id": "plainkit-horilla-crm",
+   "name": "Horilla CRM",
+   "ports": [
+    18251
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.horilla.com/crm/functional/v1.0/",
+   "project": "https://github.com/horilla/horilla-crm"
+  },
+  {
+   "id": "plainkit-huntly",
+   "name": "Huntly",
+   "ports": [
+    18231
+   ],
+   "category": "Utilities",
+   "docs": "https://huntly.codelc.com/docs",
+   "project": "https://github.com/lcomplete/huntly"
+  },
+  {
+   "id": "plainkit-its-mytabs",
+   "name": "It's MyTabs",
+   "ports": [
+    18174
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/louislam/its-mytabs/blob/master/README.md",
+   "project": "https://github.com/louislam/its-mytabs"
+  },
+  {
+   "id": "plainkit-joomla",
+   "name": "Joomla",
+   "ports": [
+    18121
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.joomla.org/",
+   "project": "https://github.com/joomla/joomla-cms"
+  },
+  {
+   "id": "plainkit-justtprint",
+   "name": "JusttPrint",
+   "ports": [
+    18238
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/ngolston/JusttPrint/blob/main/docs/GUIDE.md",
+   "project": "https://github.com/ngolston/JusttPrint"
+  },
+  {
+   "id": "plainkit-karaokedock",
+   "name": "KaraokeDock",
+   "ports": [
+    18244
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/haggardj2/KaraokeDock/blob/main/README.md",
+   "project": "https://github.com/haggardj2/KaraokeDock"
+  },
+  {
+   "id": "plainkit-knitting",
+   "name": "Knitting Library",
+   "ports": [
+    18234
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/ZeetLex/knitting-library#readme",
+   "project": "https://github.com/ZeetLex/knitting-library"
+  },
+  {
+   "id": "plainkit-koel",
+   "name": "Koel",
+   "ports": [
+    18099
+   ],
+   "category": "Audio_Video_Entertainment",
+   "docs": "https://docs.koel.dev",
+   "project": "https://github.com/koel/koel"
+  },
+  {
+   "id": "plainkit-koito",
+   "name": "Koito",
+   "ports": [
+    18168
+   ],
+   "category": "Audio_Video_Entertainment",
+   "docs": "https://koito.io/",
+   "project": "https://github.com/gabehf/koito"
+  },
+  {
+   "id": "plainkit-kolibri",
+   "name": "Kolibri",
+   "ports": [
+    18209
+   ],
+   "category": "Utilities",
+   "docs": "https://kolibri.readthedocs.io/",
+   "project": "https://github.com/learningequality/kolibri"
+  },
+  {
+   "id": "plainkit-kuvasz",
+   "name": "Kuvasz",
+   "ports": [
+    18158
+   ],
+   "category": "Utilities",
+   "docs": "https://kuvasz-uptime.dev/",
+   "project": "https://github.com/kuvasz-uptime/kuvasz"
+  },
+  {
+   "id": "plainkit-leafplayer",
+   "name": "Leafplayer",
+   "ports": [
+    18221
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/paulschwoerer/leafplayer",
+   "project": "https://github.com/paulschwoerer/leafplayer"
+  },
+  {
+   "id": "plainkit-leantime",
+   "name": "Leantime",
+   "ports": [
+    18088
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.leantime.io/",
+   "project": "https://github.com/Leantime/leantime"
+  },
+  {
+   "id": "plainkit-ledgersmb",
+   "name": "LedgerSMB",
+   "ports": [
+    18116
+   ],
+   "category": "Utilities",
+   "docs": "https://ledgersmb.org/content/documentation",
+   "project": "https://github.com/ledgersmb/LedgerSMB"
+  },
+  {
+   "id": "plainkit-librebooking",
+   "name": "LibreBooking",
+   "ports": [
+    18114
+   ],
+   "category": "Utilities",
+   "docs": "https://librebooking.readthedocs.io/",
+   "project": "https://github.com/LibreBooking/librebooking"
+  },
+  {
+   "id": "plainkit-libredesk",
+   "name": "Libredesk",
+   "ports": [
+    18108
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.libredesk.io/",
+   "project": "https://github.com/abhinavxd/libredesk"
+  },
+  {
+   "id": "plainkit-librenms",
+   "name": "LibreNMS",
+   "ports": [
+    18157
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.librenms.org/",
+   "project": "https://github.com/librenms/librenms"
+  },
+  {
+   "id": "plainkit-limesurvey",
+   "name": "LimeSurvey",
+   "ports": [
+    18151
+   ],
+   "category": "Utilities",
+   "docs": "https://www.limesurvey.org/manual",
+   "project": "https://github.com/LimeSurvey/LimeSurvey"
+  },
+  {
+   "id": "plainkit-linotp",
+   "name": "LinOTP",
+   "ports": [
+    18219
+   ],
+   "category": "Utilities",
+   "docs": "https://linotp.org/doc/latest/index.html",
+   "project": "https://github.com/LinOTP/LinOTP"
+  },
+  {
+   "id": "plainkit-localai",
+   "name": "LocalAI",
+   "ports": [
+    18080
+   ],
+   "category": "Artificial_Intelligence",
+   "docs": "https://localai.io/docs/",
+   "project": "https://github.com/mudler/LocalAI"
+  },
+  {
+   "id": "plainkit-lunalytics",
+   "name": "Lunalytics",
+   "ports": [
+    12308
+   ],
+   "category": "Utilities",
+   "docs": "https://lunalytics.xyz",
+   "project": "https://github.com/KSJaay/Lunalytics"
+  },
+  {
+   "id": "plainkit-matomo",
+   "name": "Matomo",
+   "ports": [
+    18128
+   ],
+   "category": "Web_Services",
+   "docs": "https://matomo.org/docs/",
+   "project": "https://github.com/matomo-org/matomo"
+  },
+  {
+   "id": "plainkit-mattermost",
+   "name": "Mattermost",
+   "ports": [
+    18102
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.mattermost.com/",
+   "project": "https://github.com/mattermost/mattermost"
+  },
+  {
+   "id": "plainkit-memos",
+   "name": "Memos",
+   "ports": [
+    15230
+   ],
+   "category": "Utilities",
+   "docs": "https://usememos.com/docs",
+   "project": "https://github.com/usememos/memos"
+  },
+  {
+   "id": "plainkit-mind",
+   "name": "MIND",
+   "ports": [
+    18095
+   ],
+   "category": "Utilities",
+   "docs": "https://casvt.github.io/MIND/",
+   "project": "https://github.com/Casvt/MIND"
+  },
+  {
+   "id": "plainkit-mitmproxy",
+   "name": "mitmproxy",
+   "ports": [
+    18159,
+    18160
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.mitmproxy.org/stable/",
+   "project": "https://github.com/mitmproxy/mitmproxy"
+  },
+  {
+   "id": "plainkit-mkcertweb",
+   "name": "mkcert Web UI",
+   "ports": [
+    18184
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/jeffcaldwellca/mkcertWeb",
+   "project": "https://github.com/jeffcaldwellca/mkcertWeb"
+  },
+  {
+   "id": "plainkit-mosparo",
+   "name": "mosparo",
+   "ports": [
+    18141
+   ],
+   "category": "Security",
+   "docs": "https://documentation.mosparo.io/",
+   "project": "https://github.com/mosparo/mosparo"
+  },
+  {
+   "id": "plainkit-mqttx",
+   "name": "MQTTX Web",
+   "ports": [
+    18883
+   ],
+   "category": "Development_Tools",
+   "docs": "https://mqttx.app/docs/web",
+   "project": "https://github.com/emqx/MQTTX"
+  },
+  {
+   "id": "plainkit-mybb",
+   "name": "MyBB",
+   "ports": [
+    18222
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.mybb.com/",
+   "project": "https://github.com/mybb/mybb"
+  },
+  {
+   "id": "plainkit-mytinytodo",
+   "name": "myTinyTodo",
+   "ports": [
+    18135
+   ],
+   "category": "Utilities",
+   "docs": "https://www.mytinytodo.net/",
+   "project": "https://github.com/maxpozdeev/mytinytodo"
+  },
+  {
+   "id": "plainkit-nacos",
+   "name": "Nacos",
+   "ports": [
+    18188
+   ],
+   "category": "Utilities",
+   "docs": "https://nacos.io/en/docs/latest/overview/",
+   "project": "https://github.com/alibaba/nacos"
+  },
+  {
+   "id": "plainkit-netbox",
+   "name": "NetBox",
+   "ports": [
+    18087
+   ],
+   "category": "Development_Tools",
+   "docs": "https://netboxlabs.com/docs/netbox/",
+   "project": "https://github.com/netbox-community/netbox"
+  },
+  {
+   "id": "plainkit-netdisco",
+   "name": "Netdisco",
+   "ports": [
+    18206
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/netdisco/netdisco/wiki",
+   "project": "https://github.com/netdisco/netdisco"
+  },
+  {
+   "id": "plainkit-nimbus",
+   "name": "Nimbus",
+   "ports": [
+    18147
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Turbootzz/Nimbus/tree/main/docs",
+   "project": "https://github.com/Turbootzz/Nimbus"
+  },
+  {
+   "id": "plainkit-nowen-note",
+   "name": "Nowen Note",
+   "ports": [
+    18175
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/cropflre/nowen-note/blob/main/README.en.md",
+   "project": "https://github.com/cropflre/nowen-note"
+  },
+  {
+   "id": "plainkit-nuget",
+   "name": "nuget-server",
+   "ports": [
+    18235
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/kekyo/nuget-server#readme",
+   "project": "https://github.com/kekyo/nuget-server"
+  },
+  {
+   "id": "plainkit-odoo",
+   "name": "Odoo",
+   "ports": [
+    18092
+   ],
+   "category": "Utilities",
+   "docs": "https://www.odoo.com/documentation/19.0/",
+   "project": "https://github.com/odoo/odoo"
+  },
+  {
+   "id": "plainkit-olivetin",
+   "name": "OliveTin",
+   "ports": [
+    11337
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.olivetin.app/",
+   "project": "https://github.com/OliveTin/OliveTin"
+  },
+  {
+   "id": "plainkit-omnisight",
+   "name": "OmniSight",
+   "ports": [
+    18229
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/caglaryalcin/OmniSight/blob/main/DOCUMENTATION.md",
+   "project": "https://github.com/caglaryalcin/OmniSight"
+  },
+  {
+   "id": "plainkit-omnitools",
+   "name": "OmniTools",
+   "ports": [
+    18083
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/iib0011/omni-tools#readme",
+   "project": "https://github.com/iib0011/omni-tools"
+  },
+  {
+   "id": "plainkit-openarchiver",
+   "name": "Open Archiver",
+   "ports": [
+    18169
+   ],
+   "category": "Backup_Sync",
+   "docs": "https://docs.openarchiver.com/",
+   "project": "https://github.com/LogicLabs-OU/OpenArchiver"
+  },
+  {
+   "id": "plainkit-openhabittracker",
+   "name": "OpenHabitTracker",
+   "ports": [
+    18096
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Jinjinov/OpenHabitTracker#readme",
+   "project": "https://github.com/Jinjinov/OpenHabitTracker"
+  },
+  {
+   "id": "plainkit-opennamu",
+   "name": "openNAMU",
+   "ports": [
+    18208
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/openNAMU/openNAMU/blob/beta/readme-en.md",
+   "project": "https://github.com/openNAMU/openNAMU"
+  },
+  {
+   "id": "plainkit-oxicloud",
+   "name": "OxiCloud",
+   "ports": [
+    18163
+   ],
+   "category": "Backup_Sync",
+   "docs": "https://github.com/AtalayaLabs/OxiCloud/tree/v0.10.1/docs",
+   "project": "https://github.com/AtalayaLabs/OxiCloud"
+  },
+  {
+   "id": "plainkit-pagespy",
+   "name": "PageSpy",
+   "ports": [
+    18195
+   ],
+   "category": "Utilities",
+   "docs": "https://www.pagespy.org/#/docs",
+   "project": "https://github.com/HuolalaTech/page-spy-web"
+  },
+  {
+   "id": "plainkit-peerbanhelper",
+   "name": "PeerBanHelper",
+   "ports": [
+    18190
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.pbh-btn.com/en/",
+   "project": "https://github.com/PBH-BTN/PeerBanHelper"
+  },
+  {
+   "id": "plainkit-phpipam",
+   "name": "phpIPAM",
+   "ports": [
+    18124
+   ],
+   "category": "Utilities",
+   "docs": "https://phpipam.net/documents/",
+   "project": "https://github.com/phpipam/phpipam"
+  },
+  {
+   "id": "plainkit-phplist",
+   "name": "phpList",
+   "ports": [
+    18140
+   ],
+   "category": "Web_Services",
+   "docs": "https://www.phplist.org/manual/",
+   "project": "https://github.com/phpList/phplist3"
+  },
+  {
+   "id": "plainkit-phproject",
+   "name": "Phproject",
+   "ports": [
+    18202
+   ],
+   "category": "Utilities",
+   "docs": "https://www.phproject.org/",
+   "project": "https://github.com/Alanaktion/phproject"
+  },
+  {
+   "id": "plainkit-picoclaw",
+   "name": "PicoClaw",
+   "ports": [
+    18800
+   ],
+   "category": "Artificial_Intelligence",
+   "docs": "https://docs.picoclaw.io",
+   "project": "https://github.com/sipeed/picoclaw"
+  },
+  {
+   "id": "plainkit-pinchflat",
+   "name": "Pinchflat",
+   "ports": [
+    18945
+   ],
+   "category": "Download",
+   "docs": "https://github.com/kieraneglin/pinchflat/wiki",
+   "project": "https://github.com/kieraneglin/pinchflat"
+  },
+  {
+   "id": "plainkit-pixtale",
+   "name": "Pixtale",
+   "ports": [
+    18203
+   ],
+   "category": "Utilities",
+   "docs": "https://pixtale.aslost.com",
+   "project": "https://github.com/aslost/pixtale"
+  },
+  {
+   "id": "plainkit-plainpad",
+   "name": "Plainpad",
+   "ports": [
+    18136
+   ],
+   "category": "Utilities",
+   "docs": "https://plainpad.org/",
+   "project": "https://github.com/alextselegidis/plainpad"
+  },
+  {
+   "id": "plainkit-powerdns",
+   "name": "Poweradmin",
+   "ports": [
+    18204,
+    18205
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.poweradmin.org",
+   "project": "https://github.com/poweradmin/poweradmin"
+  },
+  {
+   "id": "plainkit-pricebuddy",
+   "name": "PriceBuddy",
+   "ports": [
+    18179
+   ],
+   "category": "Utilities",
+   "docs": "https://pricebuddy.jez.me/",
+   "project": "https://github.com/jez500/pricebuddy"
+  },
+  {
+   "id": "plainkit-projectsend",
+   "name": "ProjectSend",
+   "ports": [
+    18138
+   ],
+   "category": "Web_Services",
+   "docs": "https://github.com/projectsend/projectsend",
+   "project": "https://github.com/projectsend/projectsend"
+  },
+  {
+   "id": "plainkit-questly",
+   "name": "Questly",
+   "ports": [
+    18240
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/mahansford/questly/blob/main/README.md",
+   "project": "https://github.com/mahansford/questly"
+  },
+  {
+   "id": "plainkit-ralph",
+   "name": "Ralph",
+   "ports": [
+    18213
+   ],
+   "category": "Utilities",
+   "docs": "https://ralph-ng.readthedocs.io/en/stable/",
+   "project": "https://github.com/allegro/ralph"
+  },
+  {
+   "id": "plainkit-raneto",
+   "name": "Raneto",
+   "ports": [
+    18143
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.raneto.com/",
+   "project": "https://github.com/ryanlelek/Raneto"
+  },
+  {
+   "id": "plainkit-raytha",
+   "name": "Raytha",
+   "ports": [
+    18223
+   ],
+   "category": "Utilities",
+   "docs": "https://raytha.com/docs",
+   "project": "https://github.com/RaythaHQ/raytha"
+  },
+  {
+   "id": "plainkit-reitti",
+   "name": "Reitti",
+   "ports": [
+    18103
+   ],
+   "category": "Utilities",
+   "docs": "https://www.dedicatedcode.com/projects/reitti/",
+   "project": "https://github.com/dedicatedcode/reitti"
+  },
+  {
+   "id": "plainkit-requestinbox",
+   "name": "Request Inbox",
+   "ports": [
+    18239
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/jesusnoseq/request-inbox/blob/main/README.md",
+   "project": "https://github.com/jesusnoseq/request-inbox"
+  },
+  {
+   "id": "plainkit-reviewboard",
+   "name": "Review Board",
+   "ports": [
+    18156
+   ],
+   "category": "Development_Tools",
+   "docs": "https://www.reviewboard.org/docs/manual/latest/",
+   "project": "https://github.com/reviewboard/reviewboard"
+  },
+  {
+   "id": "plainkit-rocketchat",
+   "name": "Rocket.Chat",
+   "ports": [
+    18098
+   ],
+   "category": "Web_Services",
+   "docs": "https://docs.rocket.chat",
+   "project": "https://github.com/RocketChat/Rocket.Chat"
+  },
+  {
+   "id": "plainkit-rotki",
+   "name": "rotki",
+   "ports": [
+    18091
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.rotki.com/",
+   "project": "https://github.com/rotki/rotki"
+  },
+  {
+   "id": "plainkit-rssbox",
+   "name": "RSSBox",
+   "ports": [
+    18182
+   ],
+   "category": "Utilities",
+   "docs": "https://rssbox.app/en",
+   "project": "https://github.com/versun/rssbox"
+  },
+  {
+   "id": "plainkit-rustrak",
+   "name": "Rustrak",
+   "ports": [
+    18126
+   ],
+   "category": "Development_Tools",
+   "docs": "https://rustrak.dev/getting-started/",
+   "project": "https://github.com/rustrak/rustrak"
+  },
+  {
+   "id": "plainkit-ryansend",
+   "name": "RyanSend",
+   "ports": [
+    18242
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/rlittlefield/ryansend/blob/main/README.md",
+   "project": "https://github.com/rlittlefield/ryansend"
+  },
+  {
+   "id": "plainkit-seatsurfing",
+   "name": "Seatsurfing",
+   "ports": [
+    18125
+   ],
+   "category": "Utilities",
+   "docs": "https://seatsurfing.io/docs/",
+   "project": "https://github.com/seatsurfing/seatsurfing"
+  },
+  {
+   "id": "plainkit-semaphore",
+   "name": "Semaphore UI",
+   "ports": [
+    13000
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.semaphoreui.com",
+   "project": "https://github.com/semaphoreui/semaphore"
+  },
+  {
+   "id": "plainkit-shimmie2",
+   "name": "Shimmie2",
+   "ports": [
+    18161
+   ],
+   "category": "Photography_Video",
+   "docs": "https://github.com/shish/shimmie2/blob/main/README.md",
+   "project": "https://github.com/shish/shimmie2"
+  },
+  {
+   "id": "plainkit-silo",
+   "name": "Silo",
+   "ports": [
+    19001,
+    19000
+   ],
+   "category": "Backup_Sync",
+   "docs": "https://silo.pgsty.com/docs/",
+   "project": "https://github.com/pgsty/silo"
+  },
+  {
+   "id": "plainkit-skylite-ux",
+   "name": "Skylite UX",
+   "ports": [
+    18252
+   ],
+   "category": "Utilities",
+   "docs": "https://wetzel402.github.io/Skylite-UX/usage/",
+   "project": "https://github.com/Wetzel402/Skylite-UX"
+  },
+  {
+   "id": "plainkit-snipeit",
+   "name": "Snipe-IT",
+   "ports": [
+    18086
+   ],
+   "category": "Utilities",
+   "docs": "https://snipe-it.readme.io/docs",
+   "project": "https://github.com/grokability/snipe-it"
+  },
+  {
+   "id": "plainkit-solidinvoice",
+   "name": "SolidInvoice",
+   "ports": [
+    18137
+   ],
+   "category": "Utilities",
+   "docs": "https://solidinvoice.co/docs/",
+   "project": "https://github.com/SolidInvoice/SolidInvoice"
+  },
+  {
+   "id": "plainkit-solidping",
+   "name": "SolidPing",
+   "ports": [
+    18194
+   ],
+   "category": "Utilities",
+   "docs": "https://solidping.io/docs/",
+   "project": "https://github.com/fclairamb/solidping"
+  },
+  {
+   "id": "plainkit-solidtime",
+   "name": "solidtime",
+   "ports": [
+    18129
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.solidtime.io/",
+   "project": "https://github.com/solidtime-io/solidtime"
+  },
+  {
+   "id": "plainkit-sonarqube",
+   "name": "SonarQube Community Build",
+   "ports": [
+    18166
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.sonarsource.com/sonarqube-community-build/",
+   "project": "https://github.com/SonarSource/sonarqube"
+  },
+  {
+   "id": "plainkit-sportarr",
+   "name": "Sportarr",
+   "ports": [
+    11867
+   ],
+   "category": "Audio_Video_Entertainment",
+   "docs": "https://github.com/Sportarr/Sportarr/blob/main/README.md",
+   "project": "https://github.com/Sportarr/Sportarr"
+  },
+  {
+   "id": "plainkit-tamari",
+   "name": "Tamari",
+   "ports": [
+    18133
+   ],
+   "category": "Utilities",
+   "docs": "https://tamariapp.com/docs/",
+   "project": "https://github.com/alexbates/Tamari"
+  },
+  {
+   "id": "plainkit-thingsboard",
+   "name": "ThingsBoard",
+   "ports": [
+    18119
+   ],
+   "category": "Web_Services",
+   "docs": "https://thingsboard.io/docs/",
+   "project": "https://github.com/thingsboard/thingsboard"
+  },
+  {
+   "id": "plainkit-thunderdome",
+   "name": "Thunderdome",
+   "ports": [
+    18199
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/StevenWeathers/thunderdome-planning-poker/blob/main/docs/GUIDE.md",
+   "project": "https://github.com/StevenWeathers/thunderdome-planning-poker"
+  },
+  {
+   "id": "plainkit-tianji",
+   "name": "Tianji",
+   "ports": [
+    18170
+   ],
+   "category": "Utilities",
+   "docs": "https://tianji.dev/docs/intro/",
+   "project": "https://github.com/msgbyte/tianji"
+  },
+  {
+   "id": "plainkit-timetracker",
+   "name": "TimeTracker",
+   "ports": [
+    18113
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/drytrix/TimeTracker/blob/main/docs/admin/deployment/NAS_DEPLOYMENT.md",
+   "project": "https://github.com/drytrix/TimeTracker"
+  },
+  {
+   "id": "plainkit-titra",
+   "name": "titra",
+   "ports": [
+    18097
+   ],
+   "category": "Utilities",
+   "docs": "https://wiki.titra.io",
+   "project": "https://github.com/titraio/titra"
+  },
+  {
+   "id": "plainkit-tolgee",
+   "name": "Tolgee",
+   "ports": [
+    18106
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.tolgee.io/",
+   "project": "https://github.com/tolgee/tolgee-platform"
+  },
+  {
+   "id": "plainkit-traccar",
+   "name": "Traccar",
+   "ports": [
+    18127,
+    15055,
+    15023,
+    15027,
+    15013,
+    15093
+   ],
+   "category": "Utilities",
+   "docs": "https://www.traccar.org/documentation/",
+   "project": "https://github.com/traccar/traccar"
+  },
+  {
+   "id": "plainkit-tradetally",
+   "name": "TradeTally",
+   "ports": [
+    18180
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.tradetally.io/",
+   "project": "https://github.com/GeneBO98/tradetally"
+  },
+  {
+   "id": "plainkit-traduora",
+   "name": "Traduora",
+   "ports": [
+    18118
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.traduora.co/",
+   "project": "https://github.com/ever-co/traduora"
+  },
+  {
+   "id": "plainkit-trailbase",
+   "name": "TrailBase",
+   "ports": [
+    18117
+   ],
+   "category": "Development_Tools",
+   "docs": "https://trailbase.io/getting-started/install",
+   "project": "https://github.com/trailbaseio/trailbase"
+  },
+  {
+   "id": "plainkit-trek",
+   "name": "TREK",
+   "ports": [
+    18104
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/liketrek/TREK/wiki",
+   "project": "https://github.com/liketrek/TREK"
+  },
+  {
+   "id": "plainkit-trident",
+   "name": "Trident Studio",
+   "ports": [
+    18249
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/mugenoesis/Trident/blob/master/README.md",
+   "project": "https://github.com/mugenoesis/Trident"
+  },
+  {
+   "id": "plainkit-tubearchivist",
+   "name": "Tube Archivist",
+   "ports": [
+    18101
+   ],
+   "category": "Download",
+   "docs": "https://docs.tubearchivist.com/",
+   "project": "https://github.com/tubearchivist/tubearchivist"
+  },
+  {
+   "id": "plainkit-tududi",
+   "name": "Tududi",
+   "ports": [
+    13002
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.tududi.com",
+   "project": "https://github.com/chrisvel/tududi"
+  },
+  {
+   "id": "plainkit-ujcms",
+   "name": "UJCMS",
+   "ports": [
+    18207
+   ],
+   "category": "Utilities",
+   "docs": "https://docs.ujcms.com",
+   "project": "https://github.com/dromara/ujcms"
+  },
+  {
+   "id": "plainkit-ultimate-ca-manager",
+   "name": "Ultimate CA Manager",
+   "ports": [
+    18197,
+    18198
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/NeySlim/ultimate-ca-manager/blob/main/docs/USER_GUIDE.md",
+   "project": "https://github.com/NeySlim/ultimate-ca-manager"
+  },
+  {
+   "id": "plainkit-vanblog",
+   "name": "VanBlog",
+   "ports": [
+    18191
+   ],
+   "category": "Web_Services",
+   "docs": "https://vanblog.mereith.com/en/guide/get-started",
+   "project": "https://github.com/Mereithhh/vanblog"
+  },
+  {
+   "id": "plainkit-vane",
+   "name": "Vane",
+   "ports": [
+    18100
+   ],
+   "category": "Artificial_Intelligence",
+   "docs": "https://github.com/ItzCrazyKns/Vane#readme",
+   "project": "https://github.com/ItzCrazyKns/Vane"
+  },
+  {
+   "id": "plainkit-vito",
+   "name": "Vito",
+   "ports": [
+    18225
+   ],
+   "category": "Utilities",
+   "docs": "https://vitodeploy.com/docs",
+   "project": "https://github.com/vitodeploy/vito"
+  },
+  {
+   "id": "plainkit-wally",
+   "name": "Wally",
+   "ports": [
+    18233
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/polius/Wally#readme",
+   "project": "https://github.com/polius/Wally"
+  },
+  {
+   "id": "plainkit-weblate",
+   "name": "Weblate",
+   "ports": [
+    18111
+   ],
+   "category": "Development_Tools",
+   "docs": "https://docs.weblate.org/en/latest/",
+   "project": "https://github.com/WeblateOrg/weblate"
+  },
+  {
+   "id": "plainkit-weighttracker",
+   "name": "Weight Tracker",
+   "ports": [
+    18236
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/Yusseiin/WeightTracker#readme",
+   "project": "https://github.com/Yusseiin/WeightTracker"
+  },
+  {
+   "id": "plainkit-wikmd",
+   "name": "wikmd",
+   "ports": [
+    18228
+   ],
+   "category": "Utilities",
+   "docs": "https://linbreux.github.io/wikmd/",
+   "project": "https://github.com/Linbreux/wikmd"
+  },
+  {
+   "id": "plainkit-winter",
+   "name": "Winter CMS",
+   "ports": [
+    18224
+   ],
+   "category": "Utilities",
+   "docs": "https://wintercms.com/docs",
+   "project": "https://github.com/wintercms/winter"
+  },
+  {
+   "id": "plainkit-wishlist",
+   "name": "Wishlist",
+   "ports": [
+    18109
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/cmintey/wishlist#readme",
+   "project": "https://github.com/cmintey/wishlist"
+  },
+  {
+   "id": "plainkit-wordpress",
+   "name": "WordPress",
+   "ports": [
+    18094
+   ],
+   "category": "Web_Services",
+   "docs": "https://wordpress.org/documentation/",
+   "project": "https://github.com/WordPress/WordPress"
+  },
+  {
+   "id": "plainkit-youtarr",
+   "name": "Youtarr",
+   "ports": [
+    18120
+   ],
+   "category": "Download",
+   "docs": "https://github.com/DialmasterOrg/Youtarr/tree/main/docs",
+   "project": "https://github.com/DialmasterOrg/Youtarr"
+  },
+  {
+   "id": "plainkit-youtubedlnas",
+   "name": "youtube-dl-nas",
+   "ports": [
+    18134
+   ],
+   "category": "Download",
+   "docs": "https://hyeonsangjeon.github.io/youtube-dl-nas/",
+   "project": "https://github.com/hyeonsangjeon/youtube-dl-nas"
+  },
+  {
+   "id": "plainkit-zennotes",
+   "name": "ZenNotes",
+   "ports": [
+    17878
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/ZenNotes/zennotes/tree/main/docs",
+   "project": "https://github.com/ZenNotes/zennotes"
+  },
+  {
+   "id": "plainkit-zimi",
+   "name": "Zimi",
+   "ports": [
+    18253
+   ],
+   "category": "Utilities",
+   "docs": "https://github.com/epheterson/Zimi/tree/main/docs/features",
+   "project": "https://github.com/epheterson/Zimi"
+  },
+  {
+   "id": "plainkit-zipline",
+   "name": "Zipline",
+   "ports": [
+    13300
+   ],
+   "category": "Web_Services",
+   "docs": "https://zipline.diced.sh/docs",
+   "project": "https://github.com/diced/zipline"
+  },
+  {
+   "id": "plainkit-znc",
+   "name": "ZNC",
+   "ports": [
+    18144
+   ],
+   "category": "Utilities",
+   "docs": "https://wiki.znc.in/ZNC",
+   "project": "https://github.com/znc/znc"
+  }
+ ]
+}
